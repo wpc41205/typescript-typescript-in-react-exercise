@@ -1,11 +1,12 @@
-import "./App.css";
 import Greeting from "./Greeting";
+
 function App() {
-  // TODO4 : Render ออกมาใน App.tsx
-  return(
-  <div>
-  <Greeting name="John" age={20} />
-</div>
+  return (
+    <div>
+      {/* TODO4: Render Greeting component */}
+      <Greeting name="Alice" age={25} />
+      <Greeting name="Bob" age={30} />
+    </div>
   );
 }
 

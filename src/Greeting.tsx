@@ -1,11 +1,12 @@
 // Exercise1.tsx
 import { useState } from "react";
 
-// TODO1:  ประกาศ Type ด้วย type หรือ inerface
+// TODO1: ประกาศ Type ด้วย type หรือ interface
 interface GreetingProps {
   name: string;
   age: number;
 }
+
 // TODO2: กำหนด Type ให้ props
 const Greeting = (props: GreetingProps) => {
   // TODO3: กำหนด Type ให้ useState
@@ -22,5 +23,5 @@ const Greeting = (props: GreetingProps) => {
   );
 };
 
-// TODO4 : Render ออกมาใน App.tsx
+// TODO4: Render ออกมาใน App.tsx
 export default Greeting;
