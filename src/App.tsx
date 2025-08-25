@@ -1,24 +1,27 @@
-// App.tsx
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import "./App.css";
-import Home from "./pages/Home";
-import UsersList from "./pages/UserList";
+// Exercise1.tsx
+import { useState } from "react";
 
-function App() {
-  const users = [
-    { id: 1, name: "John" },
-    { id: 2, name: "Jane" },
-    { id: 3, name: "Jim" },
-  ];
-
-  return (
-    <Router>
-      <Routes>
-        <Route path="/" element={<Home name="John" />} />
-        <Route path="/users" element={<UsersList users={users} />} />
-      </Routes>
-    </Router>
-  );
+// TODO1: ประกาศ Type ด้วย type หรือ interface
+interface GreetingProps {
+  name: string;
+  age: number;
 }
 
-export default App;
+// TODO2: กำหนด Type ให้ props
+const Greeting = (props: GreetingProps) => {
+  // TODO3: กำหนด Type ให้ useState
+  const [count, setCount] = useState<number>(0);
+
+  return (
+    <div>
+      <h1>
+        Hello {props.name}, you are {props.age} years old 👋
+      </h1>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>Click Me</button>
+    </div>
+  );
+};
+
+// TODO4: Render ออกมาใน App.tsx
+export default Greeting;
